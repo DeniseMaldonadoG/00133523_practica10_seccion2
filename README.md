@@ -1,2 +1,2 @@
-# 00133523_practica10_secci-n2
+# 00133523_practica10_seccion2
 Laboratorio 10
